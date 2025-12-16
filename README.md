@@ -1,10 +1,9 @@
 > Project Under Construction
 
-Authors
+Author 
+Shreya Koli (www.linkedin.com/in/shreya-koli-2004sk)
 
-[Aswin Lal M](https://www.linkedin.com/in/aswnss)   
-[Bhavagath Mohan](mailto:bhagavathmani2016@gmail.com)   
-[Hashir P Anwer](mailto:hashirpanwer@gmail.com)
+
 
 # Fake Logo Detection Using Machine Learning
 
@@ -38,11 +37,10 @@ The proposed mini project aims to develop a system that can detect fake or plagi
     pip install -r requirements.txt
     ```
 
-## References
-
-1. Vivek Tanniru,Tathagata Bhattacharya “Online Fake Logo Detection System”- 2023
-2. I Gede Susrama Mas Diyasa,Alfath Daryl Alhajir,Amir Muhammad Hakim,Moh. Fathur Rohman “Reverse Image Search Analysis Based on
+## Reference
+1. I Gede Susrama Mas Diyasa,Alfath Daryl Alhajir,Amir Muhammad Hakim,Moh. Fathur Rohman “Reverse Image Search Analysis Based on
 Pre-Trained Convolutional Neural Network Model”,2020 Information Technology International Seminar (ITIS)
-3. Alexander Sage, Eirikur Agustsson, Radu Timofte, Luc Van Gool “Logo Synthesis and Manipulation with Clustered Generative Adversarial Networks”,
-4. Pratamamia Agung Prihatmaja, Reverse Image Search Using Pre Trained Deep Learning Model, [Read the blog](https://medium.com/swlh/reverse-image-search-using-pretrained-deep-learning-model-83f16ef4aec8)
+2. Alexander Sage, Eirikur Agustsson, Radu Timofte, Luc Van Gool “Logo Synthesis and Manipulation with Clustered Generative Adversarial Networks”,
+3. Pratamamia Agung Prihatmaja, Reverse Image Search Using Pre Trained Deep Learning Model, [Read the blog](https://medium.com/swlh/reverse-image-search-using-pretrained-deep-learning-model-83f16ef4aec8)
+
 
